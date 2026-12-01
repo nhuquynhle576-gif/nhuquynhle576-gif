@@ -17,7 +17,7 @@
 ### About me
 
 - 🎓 Fourth-year **Information Technology** student at **Hanoi University (HANU)**, GPA 3.2/4 · 2× merit-based scholarship
-- 💼 **Business Analyst** on banking digital products: mini-apps, campaign games and internal analytics tools for **MB Bank**, and a payment hub for **BIDV**
+- 💼 **Business Analyst Collaborator at Alphaway** (since 08/2026) on **MB Bank** projects: campaign mini-games, mini-apps and internal analytics tools · previously BA Intern on a **BIDV** payment hub
 - 📊 **Data side**: forecasting, NLP classification and risk-ranking projects in Python — with careful evaluation and no data leakage
 - 🌱 Currently exploring **LLM multi-agent systems that generate test cases from requirement specs**
 - 🗣️ English B2 (HANU certificate)
@@ -53,7 +53,7 @@
 | **Money Hunter Mini Game** · MB Bank | SRS for a transaction-streak campaign game: mission rules, leaderboard, key/reward mechanics, error screens and CMS — aligned with the final Figma design. |
 | **Micro-Analysis Tool & Regional Overview (CIB / SME)** · MB Bank | Business analysis for an internal tool that shows branch market share and targets; multi-level approval workflow, change requests and region → branch reports. |
 | **Payment Hub – Phase 2 (DRO)** · BIDV, *BA Intern 2025* | Gathered requirements with the PO, wrote SRS & FS, user stories with acceptance criteria, 10+ Figma screens; worked in Scrum. |
-| **Travel Booking Website** · ISD course, *Lead BA* | Scope & requirements for an end-to-end booking platform: full SRD, 27 user stories, 20+ wireframes, use case / activity / sequence diagrams for booking & payment. |
+| **The Horizons – Travel Booking Platform** · ISD course, *Lead BA* | Real client (Viet Herping). Ran 3 Scrum sprints: backlog of 31 user stories, full SRD, 20+ wireframes, use case / activity / sequence diagrams, change & decision log approved by the client, and test cases with RTM and defect logs. |
 | **Kính Tâm** · E-Business course, *Team Leader* | Pre-launched an online store for ritual preparation: competitor analysis, customer interviews, 11 usability tests (87.5% task completion), A/B/C content tests. |
 | **[FIT: The Time Stone](https://voidono.itch.io/hanu)** · game | Game idea, storyline and functional design for a pixel-art RPG (Godot), playable on web & mobile. ★ 5.0 on itch.io. |
 
@@ -63,8 +63,8 @@
 Can Google Trends predict event-driven flower demand? Collected data from 5 sources (YouTube, Google Trends, Instagram, TikTok, Facebook), built a rolling-origin evaluation with **1,260 out-of-sample forecasts**, compared ARIMA, SARIMAX, Linear Regression and a hybrid-hurdle model (XGBoost + SARIMAX). **SARIMAX cut MAE by 10.17% vs ARIMA**; SHAP showed search interest is a key driver.
 `Python` `pandas` `SARIMAX` `XGBoost` `SHAP`
 
-#### 💬 ViGoEmotions — Vietnamese multi-label emotion recognition — *Advanced Topics in IT*
-Classified 20,664 Vietnamese social-media comments into 28 emotion labels. Compared TF-IDF + LR, BiLSTM, PhoBERT and ViSoBERT; an **ensemble reached Macro-F1 0.643** (PhoBERT 0.629). Studied decision thresholds over several seeds and robustness to noisy online text.
+#### 💬 [ViGoEmotions — Is One Threshold Enough?](https://github.com/nhuquynhle576-gif/ViGoEmotions-threshold-calibration) — *Advanced Topics in IT*
+Classified 20,664 Vietnamese social-media comments into 28 emotion labels. Compared TF-IDF + LR, BiLSTM, PhoBERT and ViSoBERT; an **ensemble reached Macro-F1 0.643**. **My part:** PhoBERT training over 3 seeds and threshold calibration (fixed / global / per-label) with cross-fitting and paired bootstrap — showing most validation gains from per-label thresholds do not carry to test.
 `PyTorch` `PhoBERT` `NLP` `Multi-label`
 
 #### 🔎 [Second Pair of Eyes](https://github.com/XuanVu05/Translation-Quality-Estimation) — *Machine Learning Applications*
