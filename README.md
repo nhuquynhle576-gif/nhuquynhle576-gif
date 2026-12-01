@@ -1,6 +1,6 @@
 ### Hi, I'm Quỳnh 👋
 
-> *Điều gì sẽ đến, sẽ đến.*
+> *What will be, will be.*
 
 Business Analyst, learning data · IT student at Hanoi University
 
