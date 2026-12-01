@@ -23,7 +23,7 @@ Lately I've also been **falling for data**. Behind every requirement there's a q
 ### 🌱 What I'm up to
 
 - 💼 Working with **Alphaway** as a BA collaborator on **MB Bank** projects (since 08/2026) — designing campaign mini-games and internal tools, from the first idea to the last edge case
-- 🤖 Exploring how **LLM agents** could turn requirement documents into test cases
+- 🧪 Building **TestFlow** *(in progress)* — a test management platform that connects to Jira and uses AI to read requirements and draft test cases. I'm shaping it from the business requirements up; more to share soon!
 - 📖 Getting better at SQL, Power BI and statistics, one small project at a time
 
 ### ✨ Things I've made or been part of
